@@ -1,4 +1,5 @@
 import Hero from "@/components/Hero";
+import StatsSection from "@/components/StatsSection";
 import ComparisonTable from "@/components/ComparisonTable";
 import ExplainerSection from "@/components/ExplainerSection";
 import GoogleSection from "@/components/GoogleSection";
@@ -11,6 +12,9 @@ export default function Home() {
     <main>
       {/* Hero with speed comparison */}
       <Hero />
+
+      {/* Speed = Revenue stats */}
+      <StatsSection />
 
       {/* Speed comparison data table */}
       <ComparisonTable />
